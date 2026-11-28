@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import logoImg from '../../logo.jpg'
 
 export default function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -13,8 +14,8 @@ export default function Navbar() {
               <div className="nav_brand-image-wrapper is-black">
                 <img
                   sizes="(max-width: 1749px) 100vw, 1749px"
-                  src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69e7ada7a53af1e609fe493a_g3.png"
-                  alt="Velour nav logo"
+                  src={logoImg}
+                  alt="ElaCi Culinary Institute logo"
                   loading="lazy"
                   className="nav_brand-image"
                 />
@@ -23,7 +24,7 @@ export default function Navbar() {
             <div className={`nav_menu ${mobileOpen ? 'is-open' : ''}`}>
               <a href="/" aria-current="page" className="nav_menu-item w-inline-block w--current"><div>Home</div></a>
               <a href="#about" className="nav_menu-item w-inline-block"><div>About</div></a>
-              <a href="#services" className="nav_menu-item w-inline-block"><div>Services</div></a>
+              <a href="#services" className="nav_menu-item w-inline-block"><div>Programs</div></a>
               <a href="#contact" className="nav_menu-item w-inline-block"><div>Contact</div></a>
             </div>
           </div>
@@ -56,15 +57,15 @@ export default function Navbar() {
               </a>
             </div>
 
-            {/* Single Book Appointment Button */}
+            {/* Single Apply Now Button */}
             <div className="nav_cta">
               <a
                 href="https://acuityscheduling.com/"
                 className="button is-nav w-variant-717cac5e-ce00-048b-d6dd-956a1b3ec778 w-inline-block"
               >
                 <div className="button_text-wrapper">
-                  <div className="button_text is-static"><div>Book Appointment</div></div>
-                  <div className="button_text is-absolute"><div>Book Appointment</div></div>
+                  <div className="button_text is-static"><div>Apply Now</div></div>
+                  <div className="button_text is-absolute"><div>Apply Now</div></div>
                 </div>
                 <div className="button_icon-nav">
                   <div className="button_bullet-nav w-variant-717cac5e-ce00-048b-d6dd-956a1b3ec778"></div>
@@ -116,8 +117,8 @@ export default function Navbar() {
                 <div className="nav-menu-overlay_brand">
                   <img
                     sizes="(max-width: 1749px) 100vw, 1749px"
-                    src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69e7ada7a53af1e609fe493a_g3.png"
-                    alt="Velour Dental Care logo"
+                    src={logoImg}
+                    alt="ElaCi Culinary Institute logo"
                     loading="lazy"
                     className="nav-menu-overlay_brand-image"
                   />
@@ -203,7 +204,7 @@ export default function Navbar() {
                   </a>
                 </div>
                 <div className="nav-menu-overlay_copyright">
-                  <p><span className="text-color-secondary">Copyright © 2026</span> <br />Velour Dental Care. All rights reserved.</p>
+                  <p><span className="text-color-secondary">Copyright © 2026</span> <br />ElaCi Culinary Institute. All rights reserved.</p>
                 </div>
               </div>
             </div>

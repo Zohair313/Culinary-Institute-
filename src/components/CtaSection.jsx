@@ -19,7 +19,7 @@ export default function CtaSection() {
         {/* Center Headline that fades out as you scroll */}
         <div className="section-cta_headline-wrapper">
           <div className="section-cta_headline">
-            <h2>A better dental experience <span className="text-style-serif">begins here.</span></h2>
+            <h2>A better culinary education <span className="text-style-serif">begins here.</span></h2>
           </div>
         </div>
 
@@ -30,7 +30,7 @@ export default function CtaSection() {
               <img
                 sizes="100vw"
                 src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69e92804a669f8df9edcb8b0_ff796b0f52f1b31eb305a8c696d02b84_Smiling%20Woman%20with%20Aligner%20%281%29.webp"
-                alt="Smiling woman holding a clear dental aligner near her face against a beige background."
+                alt="Chef holding a freshly plated dish against a beige background."
                 loading="lazy"
                 className="section-cta_card-image"
               />
@@ -38,10 +38,10 @@ export default function CtaSection() {
             <div className="section-cta_card-content">
               <div className="section-cta_card-heading">
                 <div className="section-cta_card-headline">
-                  <h3>Start Your Journey <br />to Better Dental Care</h3>
+                  <h3>Start Your Journey <br />to Culinary Mastery</h3>
                 </div>
                 <div className="section-cta_card-subheadline">
-                  <p>Experience dental care designed around comfort, precision, and natural results.</p>
+                  <p>Experience culinary training designed around craft, precision, and real-world results.</p>
                 </div>
               </div>
               <div className="section-cta_card-cta">
@@ -53,8 +53,8 @@ export default function CtaSection() {
                   className="button is-button w-inline-block"
                 >
                   <div className="button_text-wrapper">
-                    <div className="button_text is-static"><div>Book Appointment</div></div>
-                    <div className="button_text is-absolute"><div>Book Appointment</div></div>
+                    <div className="button_text is-static"><div>Apply Now</div></div>
+                    <div className="button_text is-absolute"><div>Apply Now</div></div>
                   </div>
                 </a>
               </div>

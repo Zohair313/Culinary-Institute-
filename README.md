@@ -1,32 +1,24 @@
-# Velour Dental Clinic Web Application
+# ElaCi Culinary Institute Web Application
 
-A modern, responsive, and high-performance Dental Clinic web application built with **React 19**, **Vite**, and **Tailwind CSS**.
+A modern, responsive web application for ElaCi Culinary Institute, built with React 19, Vite, and Tailwind CSS.
 
----
+## Features
 
-## 🌟 Features
+- Hero section with program highlights and Apply Now calls-to-action
+- Interactive program cards for culinary arts, pastry, hospitality, and more
+- Chef instructor profiles
+- Student reviews and testimonials
+- Enquiry form with program selection and confirmation state
+- Fully responsive for desktops, tablets, and mobile devices
 
-- **Modern Hero Section**: Highlighting compassionate care, board-certified dental specialists, ratings, and instant booking calls-to-action.
-- **Comprehensive Dental Services**: Interactive cards for General Dentistry, Teeth Whitening, Implants, Orthodontics, Pediatric Care, and Emergency relief.
-- **Why Choose Us**: Highlighted clinic advantages including painless anesthesia, hospital-grade sterilization, and transparent pricing.
-- **Specialist Profiles**: Dedicated doctor showcase cards with qualifications and experience.
-- **Patient Reviews**: Real patient ratings and testimonials.
-- **Interactive Appointment Booking Form**: Clean form with service selection, date picker, and confirmation state.
-- **Emergency & Contact Information**: Address, direct phone lines, emergency contact, opening hours, and insurance network details.
-- **Fully Responsive**: Optimized for desktops, tablets, and mobile devices.
+## Tech Stack
 
----
+- React 19
+- Vite
+- Tailwind CSS v4
+- GSAP
 
-## 🚀 Tech Stack
-
-- **React 19**
-- **Vite**
-- **Tailwind CSS v4**
-- **Lucide React Icons**
-
----
-
-## 🛠️ Getting Started
+## Getting Started
 
 ### 1. Install Dependencies
 ```bash
@@ -48,7 +40,5 @@ npm run build
 npm run preview
 ```
 
----
-
-## 📄 License
+## License
 MIT

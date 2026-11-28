@@ -205,16 +205,15 @@ function setupButtonHover(scope) {
       staticChars,
       { opacity: '100%', y: '0%' },
       { opacity: '0%', y: '-35%' },
-      { position: 0, stagger: { amount: 0.15 } }
+      { position: 0.25, duration: 0.25, stagger: { amount: 0.1 } }
     )
 
-    const absoluteChars = splitTargets(scope, scope.q('.button_text.is-absolute', trigger), 'chars', 'chars')
     scope.addTween(
       tl,
-      absoluteChars,
+      scope.q('.button_text.is-absolute', trigger),
       { y: '85%' },
       { y: '0%' },
-      { position: 0.25, stagger: { amount: 0.1 } }
+      { position: 0, duration: 0.5 }
     )
   })
 }
@@ -227,16 +226,15 @@ function setupNavButtonHover(scope) {
       staticChars,
       { y: '0%', opacity: '100%' },
       { y: '-35%', opacity: '0%' },
-      { position: 0, stagger: { amount: 0.15 } }
+      { position: 0.25, duration: 0.25, stagger: { amount: 0.1 } }
     )
 
-    const absoluteChars = splitTargets(scope, scope.q('.button_text.is-absolute', trigger), 'chars', 'chars')
     scope.addTween(
       tl,
-      absoluteChars,
+      scope.q('.button_text.is-absolute', trigger),
       { y: '85%' },
       { y: '0%' },
-      { position: 0.25, stagger: { amount: 0.1 } }
+      { position: 0, duration: 0.5 }
     )
 
     scope.addTween(tl, scope.q('.button_bullet-nav', trigger), { scale: 1 }, { scale: 0.75 }, { position: 0 })
@@ -250,14 +248,14 @@ function setupButtonIconHover(scope) {
       scope.q('.button-icon_icon.is-static', trigger),
       { opacity: '100%', y: '0%' },
       { opacity: '0%', y: '-35%' },
-      { position: 0 }
+      { position: 0.25, duration: 0.25 }
     )
     scope.addTween(
       tl,
       scope.q('.button-icon_icon.is-absolute', trigger),
       { y: '85%' },
       { y: '0%' },
-      { position: 0.25 }
+      { position: 0, duration: 0.5 }
     )
   })
 }
@@ -287,14 +285,14 @@ function setupNavPhoneHover(scope) {
       scope.q('.nav-phone-text-icon_icon.is-static', trigger),
       { y: '0%', opacity: '100%' },
       { y: '-35%', opacity: '0%' },
-      { position: 0, duration: 0.45 }
+      { position: 0.2, duration: 0.25 }
     )
     scope.addTween(
       tl,
       scope.q('.nav-phone-text-icon_icon.is-absolute', trigger),
       { y: '90%' },
       { y: '0%' },
-      { position: 0.15, duration: 0.45 }
+      { position: 0, duration: 0.45 }
     )
   })
 }
