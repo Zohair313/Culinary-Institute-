@@ -182,7 +182,7 @@ export default function Navbar() {
                       </div>
                     </div>
                   </a>
-                  <a href="https://www.facebook.com" className="button-icon_component w-inline-block">
+                  <a href="https://www.facebook.com/ELACICHEF/" className="button-icon_component w-inline-block">
                     <div className="button-icon_icon-wrapper">
                       <div className="button-icon_icon is-static">
                         <img loading="lazy" src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69f8b8156c0d6725917eb311_facebook-logo-fill.svg" alt="" className="icon-1x1-medium" />
