@@ -1,4 +1,5 @@
 import React from 'react'
+import journeyImage from '../../Start Your Journey1.jpg'
 
 export default function CtaSection() {
   return (
@@ -29,7 +30,7 @@ export default function CtaSection() {
             <div className="section-cta_card-image-wrapper">
               <img
                 sizes="100vw"
-                src="https://cdn.prod.website-files.com/69e5ea8d86a2ce4cb8ddf9dc/69e92804a669f8df9edcb8b0_ff796b0f52f1b31eb305a8c696d02b84_Smiling%20Woman%20with%20Aligner%20%281%29.webp"
+                src={journeyImage}
                 alt="Chef holding a freshly plated dish against a beige background."
                 loading="lazy"
                 className="section-cta_card-image"
