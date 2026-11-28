@@ -199,47 +199,17 @@ function splitTargets(scope, element, type, mask) {
 
 function setupButtonHover(scope) {
   setupHover(scope, '.button.is-button', (tl, trigger) => {
-    const staticChars = splitTargets(scope, scope.q('.button_text.is-static', trigger), 'chars', 'chars')
-    scope.addTween(
-      tl,
-      staticChars,
-      { opacity: '100%', y: '0%' },
-      { opacity: '0%', y: '-35%' },
-      { position: 0.25, duration: 0.25, stagger: { amount: 0.1 } }
-    )
-
-    scope.addTween(
-      tl,
-      scope.q('.button_text.is-absolute', trigger),
-      { y: '85%' },
-      { y: '0%' },
-      { position: 0, duration: 0.5 }
-    )
+    scope.addTween(tl, trigger, { scale: 1 }, { scale: 0.98 }, { position: 0, duration: 0.25 })
   })
 }
+
 
 function setupNavButtonHover(scope) {
   setupHover(scope, '.button.is-nav', (tl, trigger) => {
-    const staticChars = splitTargets(scope, scope.q('.button_text.is-static', trigger), 'chars', 'chars')
-    scope.addTween(
-      tl,
-      staticChars,
-      { y: '0%', opacity: '100%' },
-      { y: '-35%', opacity: '0%' },
-      { position: 0.25, duration: 0.25, stagger: { amount: 0.1 } }
-    )
-
-    scope.addTween(
-      tl,
-      scope.q('.button_text.is-absolute', trigger),
-      { y: '85%' },
-      { y: '0%' },
-      { position: 0, duration: 0.5 }
-    )
-
     scope.addTween(tl, scope.q('.button_bullet-nav', trigger), { scale: 1 }, { scale: 0.75 }, { position: 0 })
   })
 }
+
 
 function setupButtonIconHover(scope) {
   setupHover(scope, '.button-icon_component', (tl, trigger) => {
